@@ -1,5 +1,5 @@
 <h1 align="center">Hey there! I'm Tarun Gautam</h1>
-<h3 align="center"> Full-Stack Developer |  AI Explorer |  Tech Innovator</h3>
+<h3 align="center">🚀 Full-Stack Developer | 🤖 AI Explorer | 💡 Tech Innovator</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=tarunerror&label=Profile%20Views&color=0e75b6&style=flat" alt="tarunerror" />
@@ -7,28 +7,26 @@
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=tarunerror&theme=radical&no-frame=true&column=6" alt="tarunerror" />
+    <img src="https://github-profile-trophy.vercel.app/?username=tarunerror&theme=radical&no-frame=true&column=6&margin-w=10" alt="tarunerror" />
   </a>
 </p>
 
- Passionate about building high-performance web applications, solving complex challenges, and pushing the boundaries of tech!  
- Always learning & experimenting with **AI, Cloud Computing, and Automation**!  
+🔥 Passionate about building high-performance web applications, solving complex challenges, and pushing the boundaries of tech!  
+🌱 Always learning & experimenting with **AI, Cloud Computing, and Automation**!  
 
 ---
 
-##  About Me  
+## 🙋 About Me  
 
--  **Explore my projects:** [tarungautam.tech](https://tarungautam.tech/)  
--  **Reach me at:** [its.tarun01@gmail.com](mailto:its.tarun01@gmail.com)  
--  **Check out my resume:** [View Resume](https://drive.google.com/file/d/17kKu1SH8tWowq36nPMSx6wNhBWdokjhD/view?usp=sharing)  
--  **Diving deep into:** The fusion of AI, Cloud, and Automation to craft futuristic solutions   
--  **On a mission to:** Engineer high-performance, scalable systems that push the boundaries of innovation 
-
+- 🌐 **Explore my projects:** [tarungautam.tech](https://tarungautam.tech/)  
+- 📧 **Reach me at:** [its.tarun01@gmail.com](mailto:its.tarun01@gmail.com)  
+- 📄 **Check out my resume:** [View Resume](https://drive.google.com/file/d/17kKu1SH8tWowq36nPMSx6wNhBWdokjhD/view?usp=sharing)  
+- 🔭 **Diving deep into:** The fusion of AI, Cloud, and Automation to craft futuristic solutions  
+- 🎯 **On a mission to:** Engineer high-performance, scalable systems that push the boundaries of innovation  
 
 ---
 
-
-##  Connect with Me  
+## 🤝 Connect with Me  
 
 <p align="center">
   <a href="https://linkedin.com/in/tarunerror" target="_blank">
@@ -53,32 +51,33 @@
 
 ---
 
-##  Tech Stack  
+## 🛠️ Tech Stack  
 
-###  Programming Languages  
+### 💻 Programming Languages  
 
 <p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" alt="C" height="30"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white" alt="C++" height="30"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white" alt="Java" height="30"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" height="30"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" height="30"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" height="30"/>
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white" alt="TypeScript" height="30"/>
 </p>
 
-###  Web & Frameworks  
+### 🌐 Web & Frameworks  
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" height="30"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" height="30"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" alt="Node.js" height="30"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" height="30"/>
   <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" height="30"/>
   <img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React Native" height="30"/>
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white" alt="NestJS" height="30"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" alt="Express.js" height="30"/>
-</p> 
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" alt="Next.js" height="30"/>
+</p>
 
-###  Databases & Cloud  
+### 🗄️ Databases & Cloud  
 
 <p align="center">
   <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" height="30"/>
@@ -86,60 +85,65 @@
   <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" height="30"/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black" alt="Firebase" height="30"/>
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis" height="30"/>
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazonaws&logoColor=white" alt="AWS" height="30"/>
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white" alt="Google Cloud" height="30"/>
-</p> 
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazonwebservices&logoColor=white" alt="AWS" height="30"/>
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white" alt="Google Cloud" height="30"/>
+</p>
 
-###  DevOps & Tools  
+### ⚙️ DevOps & Tools  
 
 <p align="center">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" height="30"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" height="30"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" alt="Postman" height="30"/>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma" height="30"/>
-  <img src="https://img.shields.io/badge/Heroku-430098?style=flat&logo=heroku&logoColor=white" alt="Heroku" height="30"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux" height="30"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" alt="Vercel" height="30"/>
 </p>
 
 ---
 
-##  My GitHub Stats  
+## 📊 My GitHub Stats  
 
-###  Activity Graph:
-<p> <img src="https://github-readme-activity-graph.vercel.app/graph?username=tarunerror&theme=tokyo-night&hide_border=true"
-            alt="Activity Graph" /> </p>
-
-###  Top Languages:  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=tarunerror&show_icons=true&locale=en&layout=compact&theme=dark" alt="tarunerror" />
-</p>  
-
-###  GitHub Streak:
+### 📈 Activity Graph:
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tarunerror&theme=dark" alt="tarunerror" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tarunerror&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 </p>
 
-###  Overall Stats:  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tarunerror&show_icons=true&locale=en&theme=dark" alt="tarunerror" />
-</p>  
-
- *"Code, Commit, Conquer!"* 
-
----
-
-##  Feel Free to Contribute!  
+### 🌍 Top Languages:  
 
 <p align="center">
-   I welcome contributions to my projects! If you have any ideas, suggestions, or improvements, don't hesitate to reach out or submit a pull request! 
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=tarunerror&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="tarunerror top langs" />
+</p>
+
+### 🔥 GitHub Streak:
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=tarunerror&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="tarunerror streak stats" />
+</p>
+
+### 🏆 Overall Stats:  
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tarunerror&show_icons=true&locale=en&theme=tokyonight&hide_border=true&cache_seconds=86400&include_all_commits=true&count_private=true" alt="tarunerror github stats" />
 </p>
 
 ---
 
-<p align="center" style="color: #ffffff;">Let's build something amazing together! </p>
+💡 *"Code, Commit, Conquer!"*
 
 ---
 
-##  Thank You for Visiting My Profile! 
+## 🤗 Feel Free to Contribute!  
 
+<p align="center">
+  I welcome contributions to my projects! If you have any ideas, suggestions, or improvements, don't hesitate to reach out or submit a pull request! 🚀
+</p>
+
+---
+
+<p align="center">Let's build something amazing together! 🌟</p>
+
+---
+
+## 🙏 Thank You for Visiting My Profile!
