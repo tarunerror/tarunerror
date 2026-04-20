@@ -6,9 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=tarunerror&theme=radical&no-frame=true&column=6&margin-w=10" alt="tarunerror" />
-  </a>
+  <img src="https://github-profile-trophy.vercel.app/?username=tarunerror&theme=radical&no-frame=true&no-bg=true&column=6&margin-w=10&row=1" alt="GitHub Trophies" />
 </p>
 
 🔥 Passionate about building high-performance web applications, solving complex challenges, and pushing the boundaries of tech!  
