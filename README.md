@@ -16,7 +16,7 @@
 
 ## 🙋 About Me  
 
-- 🌐 **Explore my projects:** [tarungautam.tech](https://tarungautam.tech/)  
+- 🌐 **Explore my projects:** [tarungautam.cv](https://tarungautam.cv/)  
 - 📧 **Reach me at:** [its.tarun01@gmail.com](mailto:its.tarun01@gmail.com)  
 - 📄 **Check out my resume:** [View Resume](https://drive.google.com/file/d/17kKu1SH8tWowq36nPMSx6wNhBWdokjhD/view?usp=sharing)  
 - 🔭 **Diving deep into:** The fusion of AI, Cloud, and Automation to craft futuristic solutions  
